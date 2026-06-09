@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+venv/
+.env
+
+dist/
+build/
+
+*.spec
+
+.advanced_password_generator/
+
+app.log

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Dark Blue Background Circle -->
+  <circle cx="50" cy="50" r="48" fill="#1e293b" stroke="#0ea5e9" stroke-width="2"/>
+  
+  <!-- Outer Shield Outline -->
+  <path d="M50 20 L75 30 V55 C75 72 50 82 50 82 C50 82 25 72 25 55 V30 Z" 
+        fill="#0f172a" stroke="#0ea5e9" stroke-width="3" stroke-linejoin="round"/>
+  
+  <!-- Inner Shield Highlight -->
+  <path d="M50 25 L68 33 V52 C68 66 50 74 50 74 C50 74 32 66 32 52 V33 Z" 
+        fill="#1e293b" opacity="0.6"/>
+
+  <!-- Glowing Key Graphic inside the Shield -->
+  <path d="M50 35 C46.1 35 43 38.1 43 42 C43 45.2 45.1 47.9 48 48.7 V62 H52 V58 H55 V54 H52 V48.7 C54.9 47.9 57 45.2 57 42 C57 38.1 53.9 35 50 35 Z" 
+        fill="#0ea5e9"/>
+  
+  <!-- Key Hole cutout -->
+  <circle cx="50" cy="42" r="3" fill="#0f172a"/>
+</svg>
